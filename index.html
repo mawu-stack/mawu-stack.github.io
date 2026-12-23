@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Mawutorwu Klu | AI and software developer</title>
+<meta name="description" content="IT senior at Kean University building AI apps and software, with a cybersecurity background. See AniRecall, Titan Clash 3D, Cadence and DDoS detection research.">
+<link rel="canonical" href="https://mawu-stack.github.io/">
+<meta property="og:title" content="Mawutorwu Klu"><meta property="og:description" content="IT senior at Kean University building AI apps and software, with a cybersecurity background. See AniRecall, Titan Clash 3D, Cadence and DDoS detection research.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://mawu-stack.github.io/">
+<meta property="og:image" content="https://mawu-stack.github.io/img/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&family=Instrument+Sans:wght@400..700&display=swap">
+<style>
+/* One fixed palette in both themes: spark yellow leads, cobalt supports, tomato is the accent. */
+:root{color-scheme:light;--yel:#ffd21f;--cob:#2a2af0;--ink:#17130b;--tom:#ff4a26;--lil:#cdbcff;--pap:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--yel);color:var(--ink);font:17px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Anybody,"Arial Black",sans-serif;font-stretch:125%;font-weight:850;line-height:1.02;letter-spacing:-.025em;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,60px)}h3{font-size:clamp(20px,2vw,26px)}
+p{margin:0 0 1em;max-width:62ch}a{color:inherit;text-underline-offset:.2em}img{max-width:100%;display:block}canvas{display:block}
+.band{padding:clamp(56px,8vw,120px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center}.two.flip{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.lead{font-size:clamp(18px,1.6vw,21px);margin-top:1em}.tech{font-weight:600;font-size:15px}
+button{font:inherit;color:inherit}:focus-visible{outline:3px solid var(--ink);outline-offset:4px;border-radius:4px}
+.dark{color:#fff}.dark :focus-visible{outline-color:#fff}
+@media(max-width:860px){.two,.two.flip{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Venom button: drops crawl out of the edge and pull back into it */
+.venom{--v:var(--ink);--t:#fff;position:relative;display:inline-flex;align-items:center;min-height:52px;padding:0 28px;border:0;background:none;color:var(--t);font-weight:700;text-decoration:none;cursor:pointer;isolation:isolate;-webkit-tap-highlight-color:transparent}
+.venom i{position:absolute;inset:-26px;z-index:-1;pointer-events:none;filter:url(#goo)}
+.venom i::before{content:"";position:absolute;inset:26px;border-radius:26px;background:var(--v)}
+.venom b{position:absolute;left:var(--x);top:var(--y);width:var(--s);height:var(--s);margin:calc(var(--s)/-2);border-radius:50%;background:var(--v);transform:scale(.25);transition:transform .7s cubic-bezier(.3,1.6,.5,1) var(--d)}
+.venom:is(:hover,:focus-visible) b{transform:translate(var(--dx),var(--dy)) scale(1)}.venom:active{transform:scale(.97)}
+.row{display:flex;flex-wrap:wrap;gap:16px 22px;align-items:center;margin-top:28px}.row>a:not(.venom){font-weight:700;padding:12px 0}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="goo"><feGaussianBlur in="SourceGraphic" stdDeviation="5"/><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 22 -9"/></filter></svg>
+
+<style>
+nav{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:0 max(5vw,16px);background:var(--ink);color:#fff;min-height:56px;font-weight:600;font-size:15px}
+nav a{text-decoration:none;padding:16px 0;white-space:nowrap}nav a:hover{color:var(--yel)}nav :focus-visible{outline-color:var(--yel)}nav div{display:flex;gap:clamp(14px,2.4vw,32px)}
+@media(max-width:620px){nav .x{display:none}}
+#top{display:grid;grid-template-columns:minmax(0,40fr) minmax(0,60fr);min-height:min(780px,calc(100svh - 56px))}
+#top .say{padding:clamp(28px,5vw,72px) clamp(20px,3vw,48px) clamp(28px,4vw,56px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center}
+h1{font-size:clamp(35px,3.75vw,62px)}
+#stage{position:relative;touch-action:pan-y;cursor:ew-resize;overflow:hidden;background:linear-gradient(90deg,var(--cob) 0 26%,var(--yel) 26%);min-height:480px;user-select:none;-webkit-user-select:none}
+#stage canvas{position:absolute;inset:0;width:100%;height:100%}
+#grip{position:absolute;top:0;bottom:0;left:26%;width:4px;margin-left:-2px;background:var(--ink);pointer-events:none}
+#grip::after{content:"";position:absolute;left:50%;bottom:88px;width:56px;height:56px;margin-left:-28px;border-radius:50%;background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 56 56' fill='none' stroke='white' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 18 11 28l10 10M35 18l10 10-10 10'/%3E%3C/svg%3E")}
+#split{position:absolute;inset:auto 0 0;width:100%;height:44px;opacity:0;margin:0;pointer-events:none}#split:focus-visible~#grip::after{outline:4px solid #fff}
+.cap{position:absolute;bottom:20px;font-weight:700;pointer-events:none}.cap.l{left:20px;color:#fff}.cap.r{right:max(5vw,16px)}
+.part{position:absolute;left:0;top:0;background:var(--ink);color:#fff;border-radius:8px;padding:7px 11px;font-size:13px;line-height:1.25;text-decoration:none;white-space:nowrap;transition:opacity .25s,background .2s}
+.part b{display:block;font-size:15px}.part:hover,.part:focus-visible{background:var(--tom);z-index:3}.part.off{opacity:0;pointer-events:none}
+#wires{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}#wires line{stroke:var(--ink);stroke-width:2}
+@media(max-width:860px){#top{grid-template-columns:minmax(0,1fr)}#top .say{padding-bottom:28px}#stage{height:520px}.part{font-size:0;padding:5px 9px}.part b{font-size:13px}}
+.quick{min-height:48px;padding:0 20px;border:2px solid var(--ink);border-radius:26px;background:none;font-weight:700;cursor:pointer;white-space:nowrap}.quick:hover{background:var(--ink);color:var(--yel)}nav div{align-items:center}nav .quick{min-height:36px;padding:0 14px;border:0;background:var(--yel);color:var(--ink);font-size:15px}nav .quick:hover{background:#fff;color:var(--ink)}@media(max-width:860px){nav .quick{display:none}}
+</style>
+<nav aria-label="Main"><a href="#top">Mawutorwu Klu</a><div><a href="#work">Work</a><a class="x" href="#security">Security</a><a class="x" href="#about">About</a><a href="#resume">Resume</a><a href="#contact">Contact</a><button class="quick x" data-quick>60-second version</button></div></nav>
+<header id="top"><div class="say">
+<h1>Mawutorwu Klu takes things apart to see how they work.</h1>
+<p class="lead">I’m an IT senior at Kean University who builds AI apps and software, with a cybersecurity background. I’m looking for an internship or a job in AI or software development.</p>
+<div class="row" style="margin-top:12px"><a class="venom" href="#work">See my work</a><button class="quick" data-quick>60-second version</button><a href="#resume">Read my resume</a><a href="https://www.linkedin.com/in/mawutorwu-klu-618898262/">LinkedIn</a></div></div>
+<div id="stage"><canvas id="pc" role="img" aria-label="A desktop computer. Left of the slider it is closed; right of it, every part floats free and is labelled with a project."></canvas><svg id="wires" aria-hidden="true"></svg><div id="parts"></div>
+<input id="split" type="range" min="0" max="100" value="26" aria-label="Open or close the computer"><div id="grip"></div><span class="cap l" id="capl">How it came</span><span class="cap r">How I left it</span></div></header>
+<main>
+
+<style>
+#work{background:var(--cob);overflow:clip}#work .two{grid-template-columns:minmax(0,4fr) minmax(0,8fr)}
+#spiral{height:clamp(480px,62vw,720px);perspective:1300px;position:relative;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}#spiral.drag{cursor:grabbing}
+#rotor{position:absolute;left:50%;top:50%;transform-style:preserve-3d}
+#rotor a{position:absolute;width:clamp(210px,26vw,340px);aspect-ratio:16/10;margin:calc(clamp(210px,26vw,340px)*-.3125) calc(clamp(210px,26vw,340px)*-.5);border-radius:6px;overflow:hidden;background:var(--ink);display:block}
+#rotor img{width:100%;height:100%;object-fit:cover;pointer-events:none}
+#now{font-weight:700;min-height:1.6em;margin:24px 0 0}.step{border:2px solid #fff;background:none;border-radius:26px;min-height:48px;padding:0 20px;font-weight:700;cursor:pointer}.step:hover{background:#fff;color:var(--cob)}
+@media(max-width:860px){#work .two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="work" class="band dark"><div class="in two"><div><h2>Everything I’ve shipped, on one spiral</h2><p class="lead">Real screens from real projects. Scroll or drag to spin it, then pick one to jump to its story.</p><p id="now" aria-live="polite"></p><div class="row" style="margin-top:8px"><button class="step" id="prev">Previous</button><button class="step" id="next">Next</button></div></div>
+<div id="spiral"><div id="rotor"></div></div></div></section>
+
+<style>#anirecall{background:var(--pap)}#liquid{position:relative;aspect-ratio:1200/750;border-radius:10px;overflow:hidden;background:var(--ink)}#liquid img,#liquid canvas{position:absolute;inset:0;width:100%;height:100%}#liquid img{object-fit:cover}
+.hint{font-size:15px;margin:12px 0 0}</style>
+<section id="anirecall" class="band"><div class="in two flip"><div><div id="liquid"><img src="img/anirecall.jpg" alt="AniRecall mid-search: a remembered scene on the left, the three AI roles and their best match on the right"><canvas aria-hidden="true"></canvas></div><p class="hint">Run your cursor or finger through it. Memories are blurry too.</p></div>
+<div><h2>AniRecall</h2><p class="lead">You remember one scene from an anime but not the name. Describe it, and AniRecall finds the title.</p>
+<p>Three AI roles pass the search back and forth: one reads your clues, one searches the anime catalogs, one checks the match and sends weak answers back. It stops after three revisions and says so when its confidence is low.</p>
+<p class="tech">Next.js, React, Gemini, AniList and Jikan APIs. 255 offline test checks. Built with Skythen Therlonge.</p>
+<div class="row"><a class="venom" href="https://anirecall.vercel.app">Open AniRecall</a><a href="https://github.com/mawu-stack/anirecall">Read the code</a></div></div></div></section>
+
+<style>#titan{background:var(--tom)}#boom{width:100%;aspect-ratio:2/1;image-rendering:pixelated;touch-action:manipulation;cursor:crosshair;border-radius:10px;background:#04070f}</style>
+<section id="titan" class="band"><div class="in two"><div><h2>Titan Clash 3D</h2><p class="lead">Giant robots fight giant monsters, one on one, and knock the arena down while they do it.</p>
+<p>You can fight the computer, open a private room or find a match online. The server runs the real fight: movement, hits and damage are decided there 25 times a second, so a browser can’t just claim it landed a punch. A separate AI service studies the match and adjusts how the computer fights.</p>
+<p class="tech">JavaScript, three.js, Node.js, Socket.IO. Built with Skythen Therlonge.</p>
+<div class="row"><a class="venom" href="https://titan-clashers.netlify.app">Play Titan Clash</a><a href="https://github.com/mawu-stack/titanclash">Read the server code</a></div><p class="hint">Playing alone? Pick Fight AI. It doesn’t need the multiplayer server.</p></div>
+<div><canvas id="boom" width="1600" height="800" tabindex="0" role="button" aria-label="Titan Clash gameplay: a giant monster lands a punch on a giant robot at a city harbor. Press to detonate it."></canvas><p class="hint">A real match, mid-punch. Click it to detonate it.</p></div></div></section>
+
+<style>#ddos{background:var(--cob)}#ascii{margin:0;font:700 clamp(8px,1.32vw,16px)/1.12 ui-monospace,Menlo,Consolas,monospace;color:var(--yel);white-space:pre;overflow:hidden}
+.seg{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0}.seg button[aria-pressed=true]{background:var(--yel);border-color:var(--yel);color:var(--ink)}
+.bars{display:grid;gap:16px;margin:0}.bars div{display:grid;gap:5px}.bars b{font:850 clamp(30px,4vw,52px)/1 Anybody,sans-serif}.bars i{display:block;height:16px;background:var(--yel)}.facts{align-items:start;margin-top:clamp(28px,4vw,56px)}</style>
+<section id="ddos" class="band dark"><div class="in"><h2>Finding the attack inside the flood</h2><p class="lead">My research is on spotting DDoS attacks from network traffic with machine learning.</p>
+<div class="seg" role="group" aria-label="Traffic"><button class="step" data-m="0" aria-pressed="false">Normal day</button><button class="step" data-m="1" aria-pressed="false">Under attack</button><button class="step" data-m="2" aria-pressed="true">Detector on</button></div>
+<pre id="ascii" role="img" aria-label="Animated illustration: packets travel to a server; with the detector on, most attack packets are stopped at a wall"></pre><p class="hint">Illustration only: dots are normal packets, hashes are attack packets. Some still get past the detector. In the real test, the decision tree missed about 13% of attacks.</p>
+<div class="two facts"><div class="bars"><div><span>Decision tree, F1 score</span><b>92.72%</b><i style="width:92.72%"></i></div><div><span>Random forest, F1 score</span><b>92.17%</b><i style="width:92.17%"></i></div></div>
+<div><p>I trained on 93,696 network flows from the public CIC-DDoS2019 data and tested on 185,117 the models had never seen. The random forest raised fewer false alarms but missed more attacks than the small decision tree, so the simpler model runs in the browser demo.</p><p>These are offline results on historical, cleaned data, not live monitoring. In a separate study, I wrote a four-page paper comparing ten classifiers on software-defined network traffic.</p><div class="row"><a class="venom" style="--v:var(--yel);--t:var(--ink)" href="https://mawu-stack.github.io/personal/kean-v2/workbench.html?guest#tab-7">Inspect the research</a><a href="https://mawu-stack.github.io/personal/kean-v2/ddos-detection-research-paper.pdf">Read the paper</a><a href="https://mawu-stack.github.io/personal/kean-v2/ddos-detection-video.mp4">Watch the 3-minute video</a></div></div></div></div></section>
+
+<style>#security{background:var(--pap)}#acc{display:flex;gap:10px;height:480px;margin-top:clamp(28px,4vw,56px)}
+#acc>div{flex:1 1 0;position:relative;overflow:hidden;border-radius:10px;background:var(--c);color:var(--f);transition:flex-grow .55s cubic-bezier(.2,.8,.2,1)}#acc>div.on{flex-grow:5}
+#acc svg{position:absolute;right:-10px;top:0;height:74%;width:340px;transition:opacity .3s}#acc>div:not(.on) svg{right:50%;transform:translateX(50%);height:40%;top:8px}
+#acc button{position:absolute;inset:0;width:100%;border:0;background:none;cursor:pointer;text-align:left}#acc button:focus-visible{outline-offset:-8px;outline-color:var(--f)}
+#acc button span{position:absolute;left:24px;bottom:24px;font:850 22px/1.05 Anybody,sans-serif;font-stretch:115%;transform-origin:0 100%;transition:transform .4s,bottom .4s;white-space:nowrap}
+#acc>div:not(.on) button span{transform:rotate(-90deg) translateY(100%);left:50%;margin-left:-11px}
+#acc .on button span{bottom:148px}
+#acc p{position:absolute;left:24px;right:24px;bottom:16px;height:120px;width:min(460px,calc(100% - 48px));margin:0;opacity:0;visibility:hidden}#acc .on p{opacity:1;visibility:visible;transition:opacity .3s .25s}
+@media(max-width:860px){#acc{flex-direction:column;height:810px}#acc p{height:138px}#acc .on button span{bottom:166px}#acc>div:not(.on) button span{transform:none;left:20px;bottom:calc(50% - 11px);margin:0}#acc>div:not(.on) svg{right:0;transform:none;height:100%;top:0;width:84px;opacity:.9}#acc button span{font-size:18px}#acc>div.on{flex-grow:6}#acc svg{height:58%}}
+</style>
+<section id="security" class="band"><div class="in"><div class="two"><h2>A security workbench you can poke at</h2><div><p>K.E.A.N. is a set of 17 hands-on labs I built for IT Computer Security at Kean. Every simulation is labelled as one, and every estimate shows what it assumes. Here are four to start with.</p><div class="row" style="margin-top:12px"><a class="venom" href="https://mawu-stack.github.io/personal/kean-v2/workbench.html?guest">Open the workbench</a><a href="https://github.com/mawu-stack/personal">Read the code</a></div></div></div><div id="acc"></div></div></section>
+
+<style>#cadence{background:#320c1a;color:#ffe9df}#cadence img{border-radius:10px;width:100%}#cadence .venom{--v:#ff7354;--t:#320c1a}#cadence .two{align-items:end}</style>
+<section id="cadence" class="band dark"><div class="in"><div class="two" style="margin-bottom:clamp(28px,4vw,56px)"><h2>Cadence turns the way you talk into music</h2><div><p>Say anything. The rise and fall of your voice becomes the melody, your speed sets the tempo, and your P’s, T’s and K’s get chopped into drums. It leans towards Afrobeats, amapiano, highlife, hip-hop, lo-fi or cinematic depending on how you speak. Recordings never leave your browser.</p>
+<p class="tech">JavaScript and browser audio, no server.</p><div class="row"><a class="venom" href="https://mawu-stack.github.io/cadence/">Try Cadence</a><a href="https://github.com/mawu-stack/cadence">Read the code</a></div></div></div>
+<img src="img/cadence.jpg" loading="lazy" alt="Cadence: a voice drawn in coral on top, joined by threads to the notes it became below"></div></section>
+
+<style>#matchday{background:var(--lil)}#pitch{perspective:1000px;height:clamp(360px,46vw,560px);display:grid;place-items:center;touch-action:pan-y}
+#pitch>div{position:relative;width:min(90%,620px);aspect-ratio:13/9;transform-style:preserve-3d;transform:rotateX(42deg) rotateZ(-10deg);transition:transform .35s ease-out}
+#pitch svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}#pitch .up{transform:translateZ(1px)}#pitch .top{transform:translateZ(24px)}#pitch .mk{position:absolute;width:2px;height:2px;margin:-1px;transform:translateZ(24px)}.man{cursor:grab;touch-action:none;transition:transform .5s cubic-bezier(.3,1.3,.5,1)}.man.held{cursor:grabbing;transition:none}.man:focus-visible{outline:0}.man:focus-visible circle{stroke:#fff}#forms{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px}.chip{min-height:44px;padding:0 16px;border:2px solid var(--ink);border-radius:22px;background:none;font-weight:700;font-size:15px;cursor:pointer}.chip[aria-pressed=true],.chip:hover{background:var(--ink);color:#fff}#pitch text{font:800 15px Anybody,sans-serif;text-anchor:middle}</style>
+<section id="matchday" class="band"><div class="in two flip"><div><div id="pitch"><div>
+<svg viewBox="0 0 650 450" aria-hidden="true"><rect x="10" y="14" width="650" height="450" rx="8" fill="#17130b"/><rect width="650" height="450" rx="8" fill="#1f9d55"/><g fill="#2bb566"><path d="M65 0h65v450H65zM195 0h65v450h-65zM325 0h65v450h-65zM455 0h65v450h-65zM585 0h57a8 8 0 0 1 8 8v434a8 8 0 0 1-8 8h-57z"/></g><g fill="none" stroke="#fff" stroke-width="4"><rect x="20" y="20" width="610" height="410"/><path d="M325 20v410M20 125h95v200H20M630 125h-95v200h95M20 175h38v100H20M630 175h-38v100h38"/><circle cx="325" cy="225" r="58"/></g></svg>
+<svg class="up" viewBox="0 0 650 450" aria-hidden="true" id="runs"></svg><svg class="top" viewBox="0 0 650 450" role="group" aria-label="Movable players on a football pitch" id="team"></svg><i class="mk" style="left:0;top:0"></i><i class="mk" style="left:100%;top:0"></i><i class="mk" style="left:100%;top:100%"></i><i class="mk" style="left:0;top:100%"></i></div></div><div id="forms"><button class="chip" id="rivals" aria-pressed="false">Opponent</button><button class="chip" id="again">Reset</button></div></div>
+<div><h2>Matchday Tactics</h2><p class="lead">A match planner for amateur football coaches who don’t have an analyst.</p><p>The coach enters a scouting report and marks who is available. The app recommends a formation, a starting eleven and instructions, and explains each choice by how the opponent plays. The coach adjusts it and saves the final plan.</p><p class="tech">Python, Flask, SQLite. Semester project, team of two.</p><p class="hint">Try the board: change the formation, drag any player or the ball, and it draws the run. It’s a taste of the idea, not the app itself.</p></div></div></section>
+
+<style>#hoops{background:#211a3e}#hoops .two{align-items:start}#game{border-radius:10px;overflow:hidden;background:#100f1b;position:relative}#game iframe{border:0;width:100%;height:clamp(600px,58vw,760px);display:block}#game img{width:100%}#game .venom{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);--v:#ffb656;--t:#17130b}</style>
+<section id="hoops" class="band dark"><div class="in two"><div><h2>Basket Hoops, playable right here</h2><p class="lead">Pull the ball back and let go. Six shots each against a computer rival.</p><p>The shot follows real projectile physics, and you can aim with sliders if you’d rather not drag.</p><p class="tech">JavaScript and canvas, no libraries.</p><div class="row"><a href="https://github.com/mawu-stack/baskethoops">Read the code</a></div></div>
+<div id="game"><img src="img/hoops.jpg" loading="lazy" alt="Basket Hoops: a ball, a hoop and a city skyline at dusk"><button class="venom" id="play">Play now</button></div></div></section>
+
+<style>#about{background:var(--yel)}#portrait{width:100%;aspect-ratio:1;max-height:560px;touch-action:pan-y}</style>
+<section id="about" class="band"><div class="in two"><canvas id="portrait" role="img" aria-label="The initials MK drawn in particles that scatter from your cursor"></canvas><div><h2>It started with an electric shock</h2><p class="lead">When I was a kid I used to open up my computer to look at the parts and tinker with them. One day it shocked me, and I stopped.</p><p>The curiosity stuck. I grew up around people who understood computers, and I liked pulling hardware apart and putting it back together just to see if it would still work. That’s why I study IT, and why I build things: I understand something best once I’ve made one myself. Security taught me the other half, which is how things break.</p><p>Away from the keyboard it’s gaming, sports, music and movies, which is probably obvious from what I build.</p></div></div></section>
+
+<style>#resume{background:var(--pap)}.links{margin:-20px 0 32px;font-weight:600}.links a,.end a{display:inline-block;padding:10px 0}#resume h2{margin-bottom:clamp(28px,4vw,56px)}.cv{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px clamp(32px,6vw,88px)}.cv h3{margin:0 0 16px;padding-bottom:12px;border-bottom:4px solid var(--ink)}.cv section+section{margin-top:40px}
+.cv dl{margin:0;display:grid;gap:18px}.cv dt{font-weight:700;font-size:18px}.cv dd{margin:2px 0 0}@media(max-width:860px){.cv{grid-template-columns:minmax(0,1fr)}}</style>
+<section id="resume" class="band"><div class="in"><h2>Resume</h2><p class="links"><a href="https://www.linkedin.com/in/mawutorwu-klu-618898262/">LinkedIn</a>, <a href="https://github.com/mawu-stack">GitHub</a> and <a href="mailto:klum@kean.edu">klum@kean.edu</a></p><div class="cv"><div>
+<section><h3>Education</h3><dl><div><dt>B.S. Information Technology, Cybersecurity Option</dt><dd>Kean University, Union, NJ. Senior.</dd></div></dl></section>
+<section><h3>Projects</h3><dl id="cvp"></dl></section></div><div>
+<section><h3>Experience</h3><dl><div><dt>Administrative and Data Intern, City Foundations Church</dt><dd>Remote, June to August 2025. Produced Excel reports on social media engagement to guide outreach, kept team calendars and spreadsheets, and documented weekly meetings and follow-ups.</dd></div></dl></section>
+<section><h3>Skills</h3><dl><div><dt>Languages</dt><dd>Python, JavaScript, Java, SQL, HTML and CSS, Lua</dd></div><div><dt>AI and machine learning</dt><dd>Gemini API, multi-agent design, prompt engineering, scikit-learn, XGBoost, model evaluation</dd></div><div><dt>Web and backend</dt><dd>React, Next.js, Node.js, Flask, Socket.IO, Three.js, REST and GraphQL APIs, MySQL, SQLite</dd></div><div><dt>Tools and deployment</dt><dd>Git and GitHub, Vercel, Netlify, Render, GitHub Pages, AI-assisted development</dd></div><div><dt>Security</dt><dd>Rate limiting, input validation, secrets management, AES-GCM encryption, STRIDE threat modeling, XSS mitigation</dd></div></dl></section>
+<section><h3>Certificates</h3><dl><div><dt>Claude 101</dt><dd>Completed November 2026</dd></div><div><dt>AI Fluency</dt><dd>Completed November 2026</dd></div></dl></section>
+<section><h3>Looking for</h3><p>Internships and jobs in AI and software development.</p></section></div></div></div></section>
+</main>
+<style>#contact{background:var(--tom);padding-bottom:40px}#contact h2{font-size:clamp(36px,7vw,96px);max-width:13ch}#contact .venom{min-height:64px;padding:0 36px;font-size:19px}#contact .end{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;margin-top:clamp(56px,8vw,120px);font-weight:600}</style>
+<footer id="contact" class="band"><div class="in"><h2>Got something that needs taking apart?</h2><p class="lead">I’m looking for an internship or a job in AI or software development. Message me on LinkedIn or email me.</p><div class="row"><a class="venom" href="https://www.linkedin.com/in/mawutorwu-klu-618898262/">Message me on LinkedIn</a><a href="mailto:klum@kean.edu">klum@kean.edu</a><a href="https://github.com/mawu-stack">See my GitHub</a></div><div class="end"><span>Mawutorwu Klu, Kean University</span><a href="#top" id="shut">Put the computer back together</a></div></div></footer>
+<style>
+#quick{width:100%;height:100%;max-width:none;max-height:none;border:0;margin:0;padding:0;background:var(--pap);color:var(--ink)}#quick::backdrop{background:var(--ink)}
+#quick .in{padding:clamp(20px,3vw,40px) max(5vw,16px) 40px;max-width:1360px}#quick header{display:flex;justify-content:space-between;align-items:start;gap:20px}#quick h2{font-size:clamp(30px,4vw,52px)}#quick header p{margin:10px 0 0;font-size:18px}
+#quick .close{border:0;background:var(--ink);color:#fff;border-radius:24px;min-height:44px;padding:0 20px;font-weight:700;cursor:pointer;flex:none}
+.top3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:clamp(20px,3vw,36px) 0}.top3 div{border-radius:10px;padding:24px;display:flex;flex-direction:column}.top3 p{margin:12px 0 18px;font-size:16px}.top3 a{font-weight:700;margin-top:auto;padding:8px 0}
+.top3 .a{background:var(--cob);color:#fff}.top3 .b{background:var(--yel)}.top3 .c{background:var(--tom)}
+.fast{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 32px}.fast h3{font-size:19px;margin-bottom:8px}.fast p{font-size:16px;margin:0}
+@media(max-width:800px){.top3,.fast{grid-template-columns:minmax(0,1fr)}}
+</style>
+<dialog id="quick" aria-labelledby="qh"><div class="in"><header><div><h2 id="qh">Mawutorwu Klu, in 60 seconds</h2><p>IT senior at Kean University, cybersecurity option. Builds AI apps and software. Looking for an internship or a job in AI or software development.</p></div><button class="close" id="qclose">Close</button></header>
+<div class="top3"><div class="a"><h3>AniRecall</h3><p>AI search that names an anime from a scene you half remember. Three AI roles check each other’s work. Backed by 255 offline test checks. Built with Skythen Therlonge.</p><a href="https://anirecall.vercel.app">Open AniRecall</a></div>
+<div class="b"><h3>Machine learning research</h3><p>Trained models to spot attack traffic and tested them on 185,117 network flows they had never seen. The decision tree reached a 92.72% F1 score. Also wrote a four-page paper comparing ten classifiers.</p><a href="https://mawu-stack.github.io/personal/kean-v2/ddos-detection-research-paper.pdf">Read the paper</a></div>
+<div class="c"><h3>Titan Clash 3D</h3><p>Online 3D fighting game. The server decides every hit, 25 times a second, and an AI service adjusts how the computer fights. Built with Skythen Therlonge.</p><a href="https://titan-clashers.netlify.app">Play Titan Clash</a></div></div>
+<div class="fast"><div><h3>Builds with</h3><p>Python, JavaScript, Java, SQL, React, Next.js, Node.js, Flask, Gemini API, scikit-learn</p></div><div><h3>Security background</h3><p>Built 17 hands-on labs. Threat modeling with STRIDE, rate limiting, encryption, XSS mitigation</p></div><div><h3>Reach me</h3><p><a href="https://www.linkedin.com/in/mawutorwu-klu-618898262/">LinkedIn</a>, <a href="mailto:klum@kean.edu">klum@kean.edu</a>, <a href="https://github.com/mawu-stack">GitHub</a>, or <a href="#resume">read the full resume</a></p></div></div></div></dialog>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="data.js"></script><script src="pc.js"></script><script src="effects.js"></script><script src="fight.js"></script><script src="board.js"></script>
+</body></html>
